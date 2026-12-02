@@ -1,5 +1,12 @@
 # Changelog
 
+## [10.1.6](https://github.com/rasmuslp/eslint-config-rasmuslp/compare/v10.1.5...v10.1.6) (2026-12-02)
+
+
+### 🧹 Chores & Maintenance
+
+* **deps:** Upgrade dependencies ([#238](https://github.com/rasmuslp/eslint-config-rasmuslp/issues/238)) ([b795197](https://github.com/rasmuslp/eslint-config-rasmuslp/commit/b795197aac3865ff37a4d1fd7ca80801a8a955cf))
+
 ## [10.1.5](https://github.com/rasmuslp/eslint-config-rasmuslp/compare/v10.1.4...v10.1.5) (2026-11-01)
 
 
